@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achados & Perdidos | Itens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <nav class="navbar">
+            <a class="brand" href="index.html" aria-label="Achados e Perdidos - página inicial">
+                <span class="brand-icon" aria-hidden="true"></span>
+                <span>Achados &<br>Perdidos</span>
+            </a>
+            <div class="nav-links" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a class="active" href="itens.html">Itens</a>
+                <a href="cadastro.html">Cadastrar</a>
+                <a href="contato.html">Contato</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-shell page-heading">
+            <h1>Itens Cadastrados</h1>
+            <p>Confira abaixo os objetos que já foram registrados para retirada ou devolução.</p>
+
+            <div class="filter-row" aria-label="Filtros visuais">
+                <span class="filter active">Todos</span>
+                <span class="filter">Achados</span>
+                <span class="filter">Perdidos</span>
+            </div>
+
+            <div class="items-grid">
+                <article class="item-card">
+                    <div class="item-image phone-art" aria-label="Imagem de celular"></div>
+                    <h2>Celular</h2>
+                    <p>Local encontrado: Biblioteca</p>
+                    <a class="btn btn-primary btn-small" href="contato.html">Entrar em contato</a>
+                </article>
+                <article class="item-card">
+                    <div class="item-image wallet-art" aria-label="Imagem de carteira"></div>
+                    <h2>Carteira marrom</h2>
+                    <p>Local encontrado: Bloco B, sala 203</p>
+                    <a class="btn btn-primary btn-small" href="contato.html">Entrar em contato</a>
+                </article>
+                <article class="item-card">
+                    <div class="item-image keys-art" aria-label="Imagem de chaveiro"></div>
+                    <h2>Chaveiro</h2>
+                    <p>Local encontrado: Pátio principal</p>
+                    <a class="btn btn-primary btn-small" href="contato.html">Entrar em contato</a>
+                </article>
+            </div>
+
+            <div class="button-row page-actions">
+                <a class="btn btn-primary" href="cadastro.html">Cadastrar item</a>
+                <a class="btn btn-outline" href="index.html">Voltar para o início</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
